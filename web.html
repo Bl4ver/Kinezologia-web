@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Forráspont Kineziológia – Gangli Barbara</title>
+  <title>Forráspont Kineziológia</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,12 +15,15 @@
       theme: {
         extend: {
           colors: {
-            cream: '#FBF9F5',
-            pine: '#24352B',
-            sage: '#5B7763',
-            sageLight: '#D6E0D8',
-            sageMuted: '#EBF0EC',
-            gold: '#C5A059',
+            cream: '#FAFBF9',
+            pure: '#FFFFFF',
+            pine: '#2D4C3E',
+            sage: '#5E8461',
+            sageLight: '#DCE7DE',
+            sageMuted: '#EEF4F0',
+            gold: '#C99D44',
+            aqua: '#2D9BB8',
+            aquaLight: '#E3F3F7',
           },
           fontFamily: {
             serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
@@ -30,8 +35,8 @@
   </script>
   <style>
     body {
-      background-color: #FBF9F5;
-      color: #24352B;
+      background-color: #FAFBF9;
+      color: #2D4C3E;
     }
     .accordion-content {
       max-height: 0;
@@ -46,22 +51,25 @@
     }
   </style>
 </head>
-<body class="font-sans antialiased overflow-x-hidden selection:bg-sageLight selection:text-pine">
+<body class="font-sans antialiased overflow-x-hidden selection:bg-aquaLight selection:text-pine">
 
   <!-- Navigáció -->
-  <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-pine/10">
+  <header class="sticky top-0 z-50 bg-pure/95 backdrop-blur-md border-b border-pine/10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
-      <a href="#" class="flex flex-col leading-none group">
-        <span class="font-serif text-2xl sm:text-3xl font-semibold tracking-wide text-pine">Forráspont</span>
-        <span class="text-[10px] tracking-[0.28em] text-gold font-medium uppercase mt-0.5">Kineziológia</span>
+      <a href="#" class="flex items-center gap-3 group">
+        <img src="logo.png" alt="Forráspont Kineziológia logó" class="h-14 w-auto object-contain" />
+        <div class="hidden sm:flex flex-col leading-none">
+          <span class="font-serif text-2xl font-semibold tracking-wide text-pine">Forráspont</span>
+          <span class="text-[10px] tracking-[0.26em] text-gold font-medium uppercase mt-0.5">Kineziológia</span>
+        </div>
       </a>
 
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-pine/80">
-        <a href="#bemutatkozas" class="hover:text-pine transition">Bemutatkozás</a>
-        <a href="#modszerek" class="hover:text-pine transition">Módszerek</a>
-        <a href="#kepzesek" class="hover:text-pine transition">Képzéseim</a>
-        <a href="#arlista" class="hover:text-pine transition">Árlista</a>
-        <a href="#foglalas" class="px-5 py-2.5 rounded-full bg-pine text-cream hover:bg-sage transition">Időpontfoglalás</a>
+        <a href="#bemutatkozas" class="hover:text-aqua transition">Bemutatkozás</a>
+        <a href="#modszerek" class="hover:text-aqua transition">Módszerek</a>
+        <a href="#kepzesek" class="hover:text-aqua transition">Képzéseim</a>
+        <a href="#arlista" class="hover:text-aqua transition">Árlista</a>
+        <a href="#foglalas" class="px-5 py-2.5 rounded-full bg-pine text-pure hover:bg-sage transition shadow-sm">Időpontfoglalás</a>
       </nav>
 
       <!-- Mobil menü gomb -->
@@ -73,35 +81,36 @@
     </div>
 
     <!-- Mobil menü -->
-    <div id="mobileMenu" class="hidden md:hidden bg-cream border-t border-pine/10 px-6 py-4 space-y-3 text-sm font-medium">
-      <a href="#bemutatkozas" class="block py-1 hover:text-sage">Bemutatkozás</a>
-      <a href="#modszerek" class="block py-1 hover:text-sage">Módszerek</a>
-      <a href="#kepzesek" class="block py-1 hover:text-sage">Képzéseim</a>
-      <a href="#arlista" class="block py-1 hover:text-sage">Árlista</a>
-      <a href="#foglalas" class="inline-block mt-2 px-5 py-2.5 rounded-full bg-pine text-cream">Időpontfoglalás</a>
+    <div id="mobileMenu" class="hidden md:hidden bg-pure border-t border-pine/10 px-6 py-4 space-y-3 text-sm font-medium">
+      <a href="#bemutatkozas" class="block py-1 hover:text-aqua">Bemutatkozás</a>
+      <a href="#modszerek" class="block py-1 hover:text-aqua">Módszerek</a>
+      <a href="#kepzesek" class="block py-1 hover:text-aqua">Képzéseim</a>
+      <a href="#arlista" class="block py-1 hover:text-aqua">Árlista</a>
+      <a href="#foglalas" class="inline-block mt-2 px-5 py-2.5 rounded-full bg-pine text-pure">Időpontfoglalás</a>
     </div>
   </header>
 
-  <!-- Hero szekció -->
-  <section class="relative overflow-hidden bg-pine text-cream">
-    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1800&q=80')] bg-cover bg-center opacity-35"></div>
-    <div class="absolute inset-0 bg-gradient-to-b from-pine/60 via-pine/50 to-pine/80"></div>
+  <!-- Hero szekció (a logóval középen, tiszta világos hangulatban) -->
+  <section class="relative overflow-hidden bg-pure text-pine">
+    <!-- Nagyon lágy akvarell-szerű színfoltok a logó színeivel -->
+    <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-gold/10 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-aqua/15 blur-3xl pointer-events-none"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[34rem] h-[34rem] rounded-full bg-sageLight/35 blur-3xl pointer-events-none"></div>
 
-    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 py-24 sm:py-36 text-center">
-      <p class="inline-block px-4 py-1.5 rounded-full border border-gold/40 bg-pine/40 text-[11px] sm:text-xs tracking-[0.2em] uppercase text-gold mb-6">
-        Érintés az egészségért • Stresszoldás &amp; Balance
-      </p>
-      <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-medium leading-tight mb-6">
+    <div class="relative max-w-4xl mx-auto px-4 sm:px-6 py-16 sm:py-24 text-center">
+      <img src="logo.png" alt="Forráspont Kineziológia – Érintés az egészségért" class="w-56 sm:w-72 md:w-80 mx-auto mb-6 object-contain mix-blend-multiply" />
+
+      <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-medium leading-tight mb-5 text-pine">
         Vissza az egyensúlyodhoz
       </h1>
-      <p class="text-base sm:text-lg text-cream/90 max-w-2xl mx-auto font-light leading-relaxed mb-10">
+      <p class="text-base sm:text-lg text-pine/75 max-w-2xl mx-auto font-light leading-relaxed mb-9">
         Személyre szabott kineziológiai és stresszoldó foglalkozások felnőtteknek. Támogatás a testi, érzelmi és mentális jóllétért biztonságos, nyugodt légkörben.
       </p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#foglalas" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-cream text-pine font-medium hover:bg-sageLight transition shadow-lg">
+        <a href="#foglalas" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-pine text-pure font-medium hover:bg-sage transition shadow-md">
           Időpontot foglalok →
         </a>
-        <a href="#modszerek" class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-cream/40 text-cream hover:bg-cream/10 transition">
+        <a href="#modszerek" class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-pine/25 text-pine hover:bg-aquaLight hover:border-aqua/40 transition">
           Miben segíthetek?
         </a>
       </div>
@@ -110,7 +119,7 @@
     <!-- Hullámos elválasztó -->
     <div class="relative leading-none -mb-1">
       <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto block">
-        <path d="M0 40C240 85 480 0 720 40C960 80 1200 10 1440 45V80H0V40Z" fill="#FBF9F5"/>
+        <path d="M0 40C240 85 480 0 720 40C960 80 1200 10 1440 45V80H0V40Z" fill="#FAFBF9"/>
       </svg>
     </div>
   </section>
@@ -120,14 +129,10 @@
     <div class="grid md:grid-cols-12 gap-10 md:gap-12 items-center">
       <div class="md:col-span-5">
         <div class="relative">
-          <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-xl bg-sageLight">
-            <img
-              src="barbara.jpg"
-              alt="Gangli Barbara – Forráspont Kineziológia"
-              class="w-full h-full object-cover object-center"
-            />
+          <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-xl bg-sageLight border border-gold/20">
+            <img src="barbara.jpg" alt="Gangli Barbara – Forráspont Kineziológia" class="w-full h-full object-cover object-center" />
           </div>
-          <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:right-4 bg-cream border border-pine/10 rounded-2xl px-6 py-4 shadow-md text-center sm:text-left">
+          <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:right-4 bg-pure border border-gold/25 rounded-2xl px-6 py-4 shadow-md text-center sm:text-left">
             <p class="font-serif text-xl font-semibold text-pine">Gangli Barbara</p>
             <p class="text-xs text-sage uppercase tracking-widest mt-0.5">Forráspont alapítója</p>
           </div>
@@ -135,7 +140,7 @@
       </div>
 
       <div class="md:col-span-7 space-y-6">
-        <p class="text-xs tracking-[0.22em] uppercase text-sage font-semibold">Bemutatkozás</p>
+        <p class="text-xs tracking-[0.22em] uppercase text-aqua font-semibold">Bemutatkozás</p>
         <h2 class="font-serif text-3xl sm:text-5xl font-medium text-pine leading-tight">
           Támogató figyelem a test és a lélek egyensúlyáért
         </h2>
@@ -147,15 +152,15 @@
         </p>
 
         <div class="grid sm:grid-cols-3 gap-4 pt-2">
-          <div class="p-4 rounded-2xl bg-sageMuted border border-pine/5">
+          <div class="p-4 rounded-2xl bg-sageMuted border border-sage/15">
             <p class="font-serif text-xl text-pine font-semibold">Személyre szabott</p>
             <p class="text-xs text-pine/70 mt-1">Az aktuális élethelyzetedre hangolt alkalmak.</p>
           </div>
-          <div class="p-4 rounded-2xl bg-sageMuted border border-pine/5">
+          <div class="p-4 rounded-2xl bg-aquaLight/70 border border-aqua/15">
             <p class="font-serif text-xl text-pine font-semibold">Biztonságos tér</p>
             <p class="text-xs text-pine/70 mt-1">Nyugodt, elfogadó és ítélkezésmentes légkör.</p>
           </div>
-          <div class="p-4 rounded-2xl bg-sageMuted border border-pine/5">
+          <div class="p-4 rounded-2xl bg-gold/10 border border-gold/20">
             <p class="font-serif text-xl text-pine font-semibold">Hiteles háttér</p>
             <p class="text-xs text-pine/70 mt-1">Ausztriai és hazai szakmai képzések.</p>
           </div>
@@ -167,7 +172,7 @@
   <!-- Hullámos felső szegély -->
   <div class="leading-none -mb-1">
     <svg viewBox="0 0 1440 70" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto block">
-      <path d="M0 35C360 75 720 -10 1080 35C1260 57 1380 45 1440 30V70H0V35Z" fill="#EBF0EC"/>
+      <path d="M0 35C360 75 720 -10 1080 35C1260 57 1380 45 1440 30V70H0V35Z" fill="#EEF4F0"/>
     </svg>
   </div>
 
@@ -175,40 +180,40 @@
   <section id="modszerek" class="bg-sageMuted py-16 sm:py-28">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
-        <p class="text-xs tracking-[0.22em] uppercase text-sage font-semibold mb-3">Miben támogathatlak?</p>
+        <p class="text-xs tracking-[0.22em] uppercase text-aqua font-semibold mb-3">Miben támogathatlak?</p>
         <h2 class="font-serif text-3xl sm:text-5xl font-medium text-pine">Módszereim a belső harmóniáért</h2>
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md transition">
+        <div class="bg-pure p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md hover:border-gold/30 transition">
           <div class="w-11 h-11 rounded-full bg-sageLight flex items-center justify-center text-pine mb-5 font-serif text-xl">01</div>
           <h3 class="font-serif text-2xl font-semibold text-pine mb-3">Érintés az egészségért</h3>
           <p class="text-xs uppercase tracking-wider text-gold mb-3 font-medium">Touch for Health</p>
           <p class="text-sm text-pine/75 leading-relaxed">Kineziológiai egyensúlyozás, amely támogatja a testi és érzelmi jóllétet, segít oldani a feszültségeket és visszaállítani a természetes energiaáramlást.</p>
         </div>
 
-        <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md transition">
-          <div class="w-11 h-11 rounded-full bg-sageLight flex items-center justify-center text-pine mb-5 font-serif text-xl">02</div>
+        <div class="bg-pure p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md hover:border-aqua/30 transition">
+          <div class="w-11 h-11 rounded-full bg-aquaLight flex items-center justify-center text-pine mb-5 font-serif text-xl">02</div>
           <h3 class="font-serif text-2xl font-semibold text-pine mb-3">Hyperton-X</h3>
           <p class="text-xs uppercase tracking-wider text-gold mb-3 font-medium">Test &amp; Elme integráció</p>
           <p class="text-sm text-pine/75 leading-relaxed">A test és az elme integrációjára, mozgásra és testérzetre összpontosító gyakorlatok az izomegyensúly és a fókusz helyreállításáért.</p>
         </div>
 
-        <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md transition">
-          <div class="w-11 h-11 rounded-full bg-sageLight flex items-center justify-center text-pine mb-5 font-serif text-xl">03</div>
+        <div class="bg-pure p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md hover:border-gold/30 transition">
+          <div class="w-11 h-11 rounded-full bg-gold/15 flex items-center justify-center text-pine mb-5 font-serif text-xl">03</div>
           <h3 class="font-serif text-2xl font-semibold text-pine mb-3">Wellness kineziológia</h3>
           <p class="text-xs uppercase tracking-wider text-gold mb-3 font-medium">Stresszoldás &amp; Önismeret</p>
           <p class="text-sm text-pine/75 leading-relaxed">Stresszkezelés, életvezetés és önismeret – gyakorlati támogatás a mindennapi feszültségek könnyedebb kezeléséhez.</p>
         </div>
 
-        <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md transition md:col-span-1 lg:col-span-1">
-          <div class="w-11 h-11 rounded-full bg-sageLight flex items-center justify-center text-pine mb-5 font-serif text-xl">04</div>
+        <div class="bg-pure p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md hover:border-aqua/30 transition md:col-span-1 lg:col-span-1">
+          <div class="w-11 h-11 rounded-full bg-aquaLight flex items-center justify-center text-pine mb-5 font-serif text-xl">04</div>
           <h3 class="font-serif text-2xl font-semibold text-pine mb-3">Csakra-kiegyensúlyozás</h3>
           <p class="text-xs uppercase tracking-wider text-gold mb-3 font-medium">Chakra Balance</p>
           <p class="text-sm text-pine/75 leading-relaxed">Az energiaközpontokra épülő önismereti és mély relaxációs foglalkozás a belső nyugalom megteremtéséért.</p>
         </div>
 
-        <div class="bg-cream p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md transition md:col-span-1 lg:col-span-2 flex flex-col justify-between">
+        <div class="bg-pure p-6 sm:p-8 rounded-3xl border border-pine/5 shadow-sm hover:shadow-md hover:border-gold/30 transition md:col-span-1 lg:col-span-2 flex flex-col justify-between">
           <div>
             <div class="w-11 h-11 rounded-full bg-sageLight flex items-center justify-center text-pine mb-5 font-serif text-xl">05</div>
             <h3 class="font-serif text-2xl font-semibold text-pine mb-3">Brain Gym 101</h3>
@@ -227,14 +232,14 @@
   <!-- Hullámos alsó szegély -->
   <div class="leading-none -mt-1 bg-cream">
     <svg viewBox="0 0 1440 70" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-auto block">
-      <path d="M0 0H1440V30C1180 75 820 5 480 45C240 70 100 35 0 15V0Z" fill="#EBF0EC"/>
+      <path d="M0 0H1440V30C1180 75 820 5 480 45C240 70 100 35 0 15V0Z" fill="#EEF4F0"/>
     </svg>
   </div>
 
   <!-- Képzések (Accordion) -->
   <section id="kepzesek" class="py-16 sm:py-28 max-w-4xl mx-auto px-4 sm:px-6">
     <div class="text-center mb-12 sm:mb-14">
-      <p class="text-xs tracking-[0.22em] uppercase text-sage font-semibold mb-3">Szakmai háttér</p>
+      <p class="text-xs tracking-[0.22em] uppercase text-aqua font-semibold mb-3">Szakmai háttér</p>
       <h2 class="font-serif text-3xl sm:text-5xl font-medium text-pine">Képzéseim</h2>
     </div>
 
@@ -242,7 +247,7 @@
       <div class="accordion-item active py-5">
         <button type="button" class="accordion-btn w-full flex items-center justify-between text-left gap-4">
           <span class="font-serif text-xl sm:text-2xl font-medium text-pine">Érintés az egészségért (Touch for Health)</span>
-          <span class="accordion-icon text-2xl text-sage transition-transform duration-300 shrink-0">+</span>
+          <span class="accordion-icon text-2xl text-gold transition-transform duration-300 shrink-0">+</span>
         </button>
         <div class="accordion-content">
           <p class="pt-3 text-sm text-pine/75 leading-relaxed">
@@ -255,7 +260,7 @@
       <div class="accordion-item py-5">
         <button type="button" class="accordion-btn w-full flex items-center justify-between text-left gap-4">
           <span class="font-serif text-xl sm:text-2xl font-medium text-pine">Hyperton-X – test és elme integrációja</span>
-          <span class="accordion-icon text-2xl text-sage transition-transform duration-300 shrink-0">+</span>
+          <span class="accordion-icon text-2xl text-gold transition-transform duration-300 shrink-0">+</span>
         </button>
         <div class="accordion-content">
           <p class="pt-3 text-sm text-pine/75 leading-relaxed">
@@ -268,7 +273,7 @@
       <div class="accordion-item py-5">
         <button type="button" class="accordion-btn w-full flex items-center justify-between text-left gap-4">
           <span class="font-serif text-xl sm:text-2xl font-medium text-pine">Wellness kineziológia / Stress Release</span>
-          <span class="accordion-icon text-2xl text-sage transition-transform duration-300 shrink-0">+</span>
+          <span class="accordion-icon text-2xl text-gold transition-transform duration-300 shrink-0">+</span>
         </button>
         <div class="accordion-content">
           <p class="pt-3 text-sm text-pine/75 leading-relaxed">
@@ -280,7 +285,7 @@
       <div class="accordion-item py-5">
         <button type="button" class="accordion-btn w-full flex items-center justify-between text-left gap-4">
           <span class="font-serif text-xl sm:text-2xl font-medium text-pine">Brain Gym</span>
-          <span class="accordion-icon text-2xl text-sage transition-transform duration-300 shrink-0">+</span>
+          <span class="accordion-icon text-2xl text-gold transition-transform duration-300 shrink-0">+</span>
         </button>
         <div class="accordion-content">
           <p class="pt-3 text-sm text-pine/75 leading-relaxed">
@@ -292,15 +297,15 @@
   </section>
 
   <!-- Árlista (teljesen reszponzív) -->
-  <section id="arlista" class="py-16 sm:py-24 bg-sageMuted/60 border-y border-pine/5">
+  <section id="arlista" class="py-16 sm:py-24 bg-aquaLight/40 border-y border-pine/5">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-xl mx-auto mb-12 sm:mb-14">
-        <p class="text-xs tracking-[0.22em] uppercase text-sage font-semibold mb-3">Befektetés önmagadba</p>
+        <p class="text-xs tracking-[0.22em] uppercase text-aqua font-semibold mb-3">Befektetés önmagadba</p>
         <h2 class="font-serif text-3xl sm:text-5xl font-medium text-pine">Árlista</h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6">
-        <div class="bg-cream p-5 sm:p-7 rounded-3xl border border-pine/10 flex flex-col justify-between min-w-0">
+        <div class="bg-pure p-5 sm:p-7 rounded-3xl border border-pine/10 shadow-sm flex flex-col justify-between min-w-0">
           <div class="min-w-0">
             <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-4 mb-2">
               <h3 class="font-serif text-2xl font-semibold text-pine break-words">Első konzultáció és Balance</h3>
@@ -309,10 +314,10 @@
             <p class="text-xs uppercase tracking-widest text-gold font-medium mb-3">90 perc</p>
             <p class="text-sm text-pine/75 leading-relaxed">Átfogó állapotfelmérés, beszélgetés és kineziológiai egyensúlyozás.</p>
           </div>
-          <a href="#foglalas" onclick="selectServiceTab(0)" class="mt-6 inline-block text-sm font-medium text-pine underline underline-offset-4 hover:text-sage">Időpontot foglalok →</a>
+          <a href="#foglalas" onclick="selectServiceTab(0)" class="mt-6 inline-block text-sm font-medium text-pine underline underline-offset-4 hover:text-aqua">Időpontot foglalok →</a>
         </div>
 
-        <div class="bg-cream p-5 sm:p-7 rounded-3xl border border-pine/10 flex flex-col justify-between min-w-0">
+        <div class="bg-pure p-5 sm:p-7 rounded-3xl border border-pine/10 shadow-sm flex flex-col justify-between min-w-0">
           <div class="min-w-0">
             <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-4 mb-2">
               <h3 class="font-serif text-2xl font-semibold text-pine break-words">Egyéni Kineziológiai Balance</h3>
@@ -321,10 +326,10 @@
             <p class="text-xs uppercase tracking-widest text-gold font-medium mb-3">60 perc</p>
             <p class="text-sm text-pine/75 leading-relaxed">Személyre szabott stresszoldó és egyensúlyhelyreállító alkalom.</p>
           </div>
-          <a href="#foglalas" onclick="selectServiceTab(1)" class="mt-6 inline-block text-sm font-medium text-pine underline underline-offset-4 hover:text-sage">Időpontot foglalok →</a>
+          <a href="#foglalas" onclick="selectServiceTab(1)" class="mt-6 inline-block text-sm font-medium text-pine underline underline-offset-4 hover:text-aqua">Időpontot foglalok →</a>
         </div>
 
-        <div class="bg-cream p-5 sm:p-7 rounded-3xl border border-pine/10 flex flex-col justify-between min-w-0">
+        <div class="bg-pure p-5 sm:p-7 rounded-3xl border border-pine/10 shadow-sm flex flex-col justify-between min-w-0">
           <div class="min-w-0">
             <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-4 mb-2">
               <h3 class="font-serif text-2xl font-semibold text-pine break-words">Hiperton-X izomegyensúlyozás</h3>
@@ -333,10 +338,10 @@
             <p class="text-xs uppercase tracking-widest text-gold font-medium mb-3">60 perc • lábszenzorok</p>
             <p class="text-sm text-pine/75 leading-relaxed">Test-elme integráció és feszültségoldás. <strong>3 alkalmas bérlet: 55 000 Ft</strong></p>
           </div>
-          <a href="#foglalas" onclick="selectServiceTab(2)" class="mt-6 inline-block text-sm font-medium text-pine underline underline-offset-4 hover:text-sage">Időpontot foglalok →</a>
+          <a href="#foglalas" onclick="selectServiceTab(2)" class="mt-6 inline-block text-sm font-medium text-pine underline underline-offset-4 hover:text-aqua">Időpontot foglalok →</a>
         </div>
 
-        <div class="bg-cream p-5 sm:p-7 rounded-3xl border border-pine/10 flex flex-col justify-between min-w-0">
+        <div class="bg-pure p-5 sm:p-7 rounded-3xl border border-pine/10 shadow-sm flex flex-col justify-between min-w-0">
           <div class="min-w-0">
             <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1 sm:gap-4 mb-2">
               <h3 class="font-serif text-2xl font-semibold text-pine break-words">Energetikai &amp; Csakra harmonizálás</h3>
@@ -345,17 +350,17 @@
             <p class="text-xs uppercase tracking-widest text-gold font-medium mb-3">60 perc</p>
             <p class="text-sm text-pine/75 leading-relaxed">Mély relaxáció és feltöltődés. <strong>3 alkalmas bérlet: 55 000 Ft</strong></p>
           </div>
-          <a href="#foglalas" onclick="selectServiceTab(3)" class="mt-6 inline-block text-sm font-medium text-pine underline underline-offset-4 hover:text-sage">Időpontot foglalok →</a>
+          <a href="#foglalas" onclick="selectServiceTab(3)" class="mt-6 inline-block text-sm font-medium text-pine underline underline-offset-4 hover:text-aqua">Időpontot foglalok →</a>
         </div>
 
-        <div class="bg-cream p-5 sm:p-7 rounded-3xl border border-pine/10 md:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4 min-w-0">
+        <div class="bg-pure p-5 sm:p-7 rounded-3xl border border-pine/10 shadow-sm md:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4 min-w-0">
           <div class="min-w-0">
             <h3 class="font-serif text-2xl font-semibold text-pine break-words">Brain Gym – egyéni foglalkozás (felnőtteknek)</h3>
             <p class="text-sm text-pine/75 mt-1">60 perc • <strong>3 alkalmas bérlet: 40 000 Ft</strong></p>
           </div>
           <div class="flex flex-wrap items-center justify-between sm:justify-end gap-4 sm:gap-6 shrink-0">
             <span class="font-serif text-2xl font-semibold text-sage whitespace-nowrap">15 000 Ft</span>
-            <a href="#foglalas" onclick="selectServiceTab(4)" class="px-5 py-2.5 rounded-full bg-pine text-cream text-sm hover:bg-sage transition whitespace-nowrap">Foglalás</a>
+            <a href="#foglalas" onclick="selectServiceTab(4)" class="px-5 py-2.5 rounded-full bg-pine text-pure text-sm hover:bg-sage transition whitespace-nowrap">Foglalás</a>
           </div>
         </div>
       </div>
@@ -365,7 +370,7 @@
   <!-- Időpontfoglalás - Magyar Cal.com beágyazás szolgáltatásválasztóval -->
   <section id="foglalas" class="py-16 sm:py-28 max-w-5xl mx-auto px-4 sm:px-6">
     <div class="text-center max-w-2xl mx-auto mb-10">
-      <p class="text-xs tracking-[0.22em] uppercase text-sage font-semibold mb-3">Időpontfoglalás</p>
+      <p class="text-xs tracking-[0.22em] uppercase text-aqua font-semibold mb-3">Időpontfoglalás</p>
       <h2 class="font-serif text-3xl sm:text-5xl font-medium text-pine mb-4">Válassz szolgáltatást és időpontot</h2>
       <p class="text-sm text-pine/75">Válaszd ki az alábbi fülek közül, melyik alkalomra szeretnél jönni, majd kattints a neked megfelelő napra. A foglalásról azonnal magyar nyelvű e-mail visszaigazolást kapsz.</p>
     </div>
@@ -374,32 +379,32 @@
     <div id="serviceTabs" class="flex flex-wrap justify-center gap-2 sm:gap-2.5 mb-8">
       <button type="button"
         data-cal-link="felhasznaloneved/elso-konzultacio"
-        class="service-tab active px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine bg-pine text-cream transition">
+        class="service-tab active px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine bg-pine text-pure transition">
         Első konzultáció (90 perc)
       </button>
       <button type="button"
         data-cal-link="felhasznaloneved/egyeni-balance"
-        class="service-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine/20 bg-cream text-pine hover:border-pine transition">
+        class="service-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine/20 bg-pure text-pine hover:border-aqua transition">
         Egyéni Balance (60 perc)
       </button>
       <button type="button"
         data-cal-link="felhasznaloneved/hiperton-x"
-        class="service-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine/20 bg-cream text-pine hover:border-pine transition">
+        class="service-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine/20 bg-pure text-pine hover:border-aqua transition">
         Hiperton-X (60 perc)
       </button>
       <button type="button"
         data-cal-link="felhasznaloneved/csakra-harmonizalas"
-        class="service-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine/20 bg-cream text-pine hover:border-pine transition">
+        class="service-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine/20 bg-pure text-pine hover:border-aqua transition">
         Csakra harmonizálás (60 perc)
       </button>
       <button type="button"
         data-cal-link="felhasznaloneved/brain-gym"
-        class="service-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine/20 bg-cream text-pine hover:border-pine transition">
+        class="service-tab px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-medium border border-pine/20 bg-pure text-pine hover:border-aqua transition">
         Brain Gym (60 perc)
       </button>
     </div>
 
-    <div class="bg-cream rounded-3xl border border-pine/10 shadow-lg overflow-hidden p-2 sm:p-4">
+    <div class="bg-pure rounded-3xl border border-pine/10 shadow-lg overflow-hidden p-2 sm:p-4">
       <!-- Cal.com Inline Widget konténer -->
       <div id="my-cal-inline" style="width:100%;height:100%;overflow:visible"></div>
     </div>
@@ -413,28 +418,35 @@
   </section>
 
   <!-- Lábléc -->
-  <footer class="bg-pine text-cream/85 py-16">
+  <footer class="bg-pine text-pure/85 py-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 grid sm:grid-cols-3 gap-10">
       <div>
-        <p class="font-serif text-3xl text-cream font-medium">Forráspont</p>
-        <p class="text-xs tracking-[0.25em] text-gold uppercase mt-1">Kineziológia • Gangli Barbara</p>
-        <p class="text-sm text-cream/70 mt-4 font-light">Érintés az egészségért. Vissza a belső egyensúlyodhoz.</p>
+        <div class="flex items-center gap-3 mb-2">
+          <div class="bg-pure rounded-full p-1.5 w-12 h-12 flex items-center justify-center shrink-0">
+            <img src="logo.png" alt="Forráspont" class="w-full h-full object-contain" />
+          </div>
+          <div>
+            <p class="font-serif text-3xl text-pure font-medium leading-none">Forráspont</p>
+            <p class="text-[10px] tracking-[0.25em] text-gold uppercase mt-1">Kineziológia • Gangli Barbara</p>
+          </div>
+        </div>
+        <p class="text-sm text-pure/70 mt-4 font-light">Érintés az egészségért. Vissza a belső egyensúlyodhoz.</p>
       </div>
       <div class="space-y-2 text-sm">
-        <p class="font-medium text-cream mb-3">Menü</p>
+        <p class="font-medium text-pure mb-3">Menü</p>
         <a href="#bemutatkozas" class="block hover:text-gold transition">Bemutatkozás</a>
         <a href="#modszerek" class="block hover:text-gold transition">Módszerek</a>
         <a href="#kepzesek" class="block hover:text-gold transition">Képzéseim</a>
         <a href="#arlista" class="block hover:text-gold transition">Árlista</a>
       </div>
       <div class="space-y-2 text-sm">
-        <p class="font-medium text-cream mb-3">Elérhetőség</p>
-        <p class="text-cream/70">E-mail: info@forraspont.hu</p>
-        <p class="text-cream/70">Telefon: +36 XX XXX XXXX</p>
+        <p class="font-medium text-pure mb-3">Elérhetőség</p>
+        <p class="text-pure/70">E-mail: info@forraspont.hu</p>
+        <p class="text-pure/70">Telefon: +36 XX XXX XXXX</p>
         <a href="#foglalas" class="inline-block mt-3 text-gold hover:underline">Online időpontfoglalás →</a>
       </div>
     </div>
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-cream/10 text-xs text-cream/50 text-center">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 mt-12 pt-6 border-t border-pure/10 text-xs text-pure/50 text-center">
       © 2026 Forráspont Kineziológia – Minden jog fenntartva.
     </div>
   </footer>
@@ -506,7 +518,7 @@
         theme: "light",
         styles: {
           branding: {
-            brandColor: "#4D6B56"
+            brandColor: "#2D4C3E"
           }
         },
         hideEventTypeDetails: false,
@@ -534,11 +546,11 @@
     tabs.forEach(tab => {
       tab.addEventListener('click', () => {
         tabs.forEach(t => {
-          t.classList.remove('active', 'bg-pine', 'text-cream', 'border-pine');
-          t.classList.add('bg-cream', 'text-pine', 'border-pine/20');
+          t.classList.remove('active', 'bg-pine', 'text-pure', 'border-pine');
+          t.classList.add('bg-pure', 'text-pine', 'border-pine/20');
         });
-        tab.classList.add('active', 'bg-pine', 'text-cream', 'border-pine');
-        tab.classList.remove('bg-cream', 'text-pine', 'border-pine/20');
+        tab.classList.add('active', 'bg-pine', 'text-pure', 'border-pine');
+        tab.classList.remove('bg-pure', 'text-pine', 'border-pine/20');
 
         loadCal(tab.dataset.calLink);
       });
